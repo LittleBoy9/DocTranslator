@@ -1,0 +1,7 @@
+{
+  "name": "Doctor Visit Translator",
+  "description": "Translates doctor visits from medical jargon to simple, human language. Generates schedules, summaries, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

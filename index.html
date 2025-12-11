@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctor Visit Translator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f0f9ff;
+      }
+      /* Custom scrollbar for better aesthetics */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+
+      /* Print Styles for "Fridge Mode" */
+      @media print {
+        body {
+          background-color: white;
+        }
+        /* Hide non-printable elements */
+        .no-print, header, footer, button {
+          display: none !important;
+        }
+        /* Expand container */
+        .max-w-2xl, .max-w-3xl {
+          max-width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        /* Simplify colors for black and white printing */
+        .bg-blue-50, .bg-purple-50, .bg-orange-50, .bg-white {
+          background-color: white !important;
+          border: 1px solid #ddd !important;
+        }
+        .text-blue-600, .text-purple-600, .text-orange-600 {
+          color: black !important;
+        }
+        /* Ensure text is dark */
+        p, h1, h2, h3, li {
+          color: black !important;
+        }
+        /* Force page breaks */
+        .break-inside-avoid {
+          page-break-inside: avoid;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.32.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
